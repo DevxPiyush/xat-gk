@@ -44,6 +44,19 @@ dialog .lib-entry{border-bottom-color:#9da58b}
 dialog .lib-entry summary{color:#17251a;font-weight:700}
 dialog .lib-entry p{color:#273a29!important;font-size:14px;line-height:1.65}
 dialog .lib-entry small,#revision-total,.revision-head p{color:#53644d}
+dialog .revision-entry{background:#f1e8ce;border-color:#a6a17f;color:#17251a}
+dialog .revision-entry summary{color:#17251a}
+dialog .revision-entry.is-correct{border-left-color:#28563a}
+dialog .revision-entry.is-missed{border-left-color:#9c452f}
+dialog .revision-status{color:#53644d}
+dialog .revision-entry.is-correct .revision-status{color:#28563a}
+dialog .revision-entry.is-missed .revision-status{color:#9c452f}
+dialog .revision-answer{border-top-color:#a6a17f;color:#273a29}
+dialog .revision-answer small{color:#53644d}
+dialog .revision-correct{color:#28563a}
+dialog #revision-search{width:100%;margin:0 0 10px;padding:12px 14px;background:#fff8e6;color:#17251a;border:2px solid #17251a;border-radius:4px;box-shadow:3px 3px 0 #17251a;font:inherit}
+dialog .revision-filter{background:#fff8e6;color:#17251a;border-color:#53644d}
+dialog .revision-filter.active{background:#d2ed67;color:#17251a;border-color:#17251a}
 
 :root{color-scheme:light;--bg:#f4ecd3;--panel:#fff8e6;--line:#1d2b1f;--text:#17251a;--muted:#53644d;--aqua:#c8ec5a;--purple:#e86b4a}
 body{color:var(--text);background:radial-gradient(ellipse at 82% 20%,#e0c77980,transparent 30%),radial-gradient(ellipse at 12% 54%,#b4ce8c66,transparent 33%),#f4ecd3}
