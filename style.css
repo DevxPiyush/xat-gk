@@ -128,6 +128,7 @@ dialog::backdrop{background:#14271dcc;backdrop-filter:blur(4px)}
 .loader-orbit i{background:#d2ed67;box-shadow:0 0 20px #d2ed67}
 
 @media(max-width:900px){.hero{background:linear-gradient(150deg,#f9f2df,#e8e4cb)}}
+.review p{color:#123d22!important}
 @media(prefers-reduced-motion:reduce){.plane-silhouette{animation:none}.domain:hover,.domain:focus-visible,.op:hover,.op:focus-visible,.primary:hover,.secondary:hover{transform:none}}
 
 .hero{grid-template-columns:45% 55%}
