@@ -1,0 +1,1652 @@
+{
+  "source": "SM1002211_Chapters.pdf",
+  "pages_reviewed": 59,
+  "existing_questions_preserved": 764,
+  "candidate_facts": 1599,
+  "new_questions": 1357,
+  "duplicate_candidates_skipped": 209,
+  "other_candidates_skipped": 10,
+  "total_questions": 2121,
+  "new_by_domain": {
+    "Arts & Culture": 438,
+    "Business": 30,
+    "Finance": 50,
+    "Geography": 316,
+    "History": 91,
+    "Important days": 49,
+    "Polity": 76,
+    "Science & Tech": 202,
+    "Sports": 100,
+    "World Affairs": 5
+  },
+  "new_by_page": {
+    "p. 32": 8,
+    "p. 33": 16,
+    "p. 39": 52,
+    "p. 40": 61,
+    "p. 41": 66,
+    "p. 42": 64,
+    "p. 43": 62,
+    "p. 44": 64,
+    "p. 45": 42,
+    "p. 48": 6,
+    "p. 49": 4,
+    "p. 50": 3,
+    "p. 25": 15,
+    "p. 26": 14,
+    "p. 27": 1,
+    "p. 37": 84,
+    "p. 38": 47,
+    "p. 2": 19,
+    "p. 3": 18,
+    "p. 12": 29,
+    "p. 34": 39,
+    "p. 35": 88,
+    "p. 36": 66,
+    "p. 51": 52,
+    "p. 52": 18,
+    "p. 53": 10,
+    "p. 54": 2,
+    "p. 55": 2,
+    "p. 56": 2,
+    "p. 57": 1,
+    "p. 58": 2,
+    "p. 59": 2,
+    "p. 46": 15,
+    "p. 47": 29,
+    "p. 7": 17,
+    "p. 13": 40,
+    "p. 1": 14,
+    "p. 14": 39,
+    "p. 15": 27,
+    "p. 16": 11,
+    "p. 17": 40,
+    "p. 18": 23,
+    "p. 19": 12,
+    "p. 20": 18,
+    "p. 21": 13,
+    "p. 22": 25,
+    "p. 23": 30,
+    "p. 24": 45
+  },
+  "exclusions": "No new current affairs, executive appointments, dated rankings, population or economic statistics, mutable membership counts, ambiguous historical claims or broken text rows. Historical dated events and awards retained. This is broad static coverage, not a claim that every sentence was converted. Book, table and prose distractors generated; source not independently fact-checked. Automated deduplication can miss paraphrases. Existing current affairs retained.",
+  "duplicate_log": [
+    [
+      1,
+      "Which is the largest planet in the Solar System?",
+      "2b48bc22c37b"
+    ],
+    [
+      2,
+      "Which location is associated with Great Sandy Desert?",
+      "e52f7b67b429"
+    ],
+    [
+      12,
+      "In which Indian state is Bannarghatta National Park located?",
+      "d1793d65c85f"
+    ],
+    [
+      12,
+      "In which Indian state is Dandeli Sanctuary located?",
+      "5572b7a27fbb"
+    ],
+    [
+      12,
+      "In which Indian state is Gautam Buddha Sanctuary located?",
+      "cf57584e6967"
+    ],
+    [
+      12,
+      "In which Indian state is Kanha National Park located?",
+      "34896e053e2b"
+    ],
+    [
+      12,
+      "In which Indian state is Kinnersani Sanctuary located?",
+      "aa9e32a40891"
+    ],
+    [
+      12,
+      "In which Indian state is Manas Sanctuary located?",
+      "31f22477b9ab"
+    ],
+    [
+      12,
+      "In which Indian state is Mukambika Sanctuary located?",
+      "5572b7a27fbb"
+    ],
+    [
+      12,
+      "In which Indian state is Nawegoan National Park located?",
+      "7d3352f3bb07"
+    ],
+    [
+      12,
+      "In which Indian state is Panchmarhi Sanctuary located?",
+      "ae39c8848891"
+    ],
+    [
+      12,
+      "In which Indian state is Sariska Sanctuary located?",
+      "2f9f28965e90"
+    ],
+    [
+      12,
+      "In which Indian state is Sharavati Valley Sanctuary located?",
+      "5572b7a27fbb"
+    ],
+    [
+      12,
+      "In which Indian state is Tadoba National Park located?",
+      "7d3352f3bb07"
+    ],
+    [
+      12,
+      "In which Indian state is Tadvai Sanctuary located?",
+      "aa9e32a40891"
+    ],
+    [
+      12,
+      "In which Indian state is Tungabhadra Sanctuary located?",
+      "5572b7a27fbb"
+    ],
+    [
+      12,
+      "In which Indian state is Valvadar National Park located?",
+      "ae7461334c7c"
+    ],
+    [
+      12,
+      "In which Indian state is Wayanad Sanctuary located?",
+      "0a22bc15d333"
+    ],
+    [
+      13,
+      "Which person held the office of Vice President of India during 1967-1969?",
+      "291346c4502f"
+    ],
+    [
+      13,
+      "Which person held the office of Vice President of India during 1984-1987?",
+      "918f4ea8b585"
+    ],
+    [
+      13,
+      "Which person held the office of Vice President of India during 1987-1992?",
+      "52f92eb06b74"
+    ],
+    [
+      13,
+      "Which person held the office of Vice President of India during 1992-1997?",
+      "a624cbb4e321"
+    ],
+    [
+      13,
+      "Which person held the office of Prime Minister of India during January 14,1980-October 31,1984?",
+      "6643ffce1ee2"
+    ],
+    [
+      13,
+      "Which person held the office of Prime Minister of India during March 19,1998-Octerber 12, 1999?",
+      "8bbc6cec17c7"
+    ],
+    [
+      18,
+      "Which field is described as: fossil plants?",
+      "28a00f917e6e"
+    ],
+    [
+      19,
+      "Which instrument or unit is associated with stellar distance?",
+      "9376ffe0e4a1"
+    ],
+    [
+      20,
+      "Which instrument or unit is associated with blood pressure?",
+      "c027b76e9332"
+    ],
+    [
+      22,
+      "Which sport is associated with Uber Cup?",
+      "027cd348deee"
+    ],
+    [
+      22,
+      "Which sport is associated with Deodhar Trophy?",
+      "fabae6c0657c"
+    ],
+    [
+      22,
+      "Which sport is associated with Ranji Trophy?",
+      "fabae6c0657c"
+    ],
+    [
+      22,
+      "Which sport is associated with Irani Trophy?",
+      "fabae6c0657c"
+    ],
+    [
+      22,
+      "Which sport is associated with Subroto Cup?",
+      "c7d51e11376b"
+    ],
+    [
+      22,
+      "Which sport is associated with Walker Cup?",
+      "05a589922044"
+    ],
+    [
+      23,
+      "Which sport is associated with Agha Khan Cup?",
+      "b9e2241b4b37"
+    ],
+    [
+      23,
+      "Which sport is associated with Davis Cup?",
+      "87bc30e1a8ac"
+    ],
+    [
+      23,
+      "Which city hosted the 1924 Summer Olympics?",
+      "009bfa8bac76"
+    ],
+    [
+      23,
+      "Which city hosted the 1948 Summer Olympics?",
+      "a1c2cd4df4ae"
+    ],
+    [
+      23,
+      "Which city hosted the 1984 Summer Olympics?",
+      "afe3b4f85d86"
+    ],
+    [
+      23,
+      "Which city hosted the 2004 Summer Olympics?",
+      "1827f7f94ced"
+    ],
+    [
+      23,
+      "Which city hosted the 2012 Summer Olympics?",
+      "a1c2cd4df4ae"
+    ],
+    [
+      25,
+      "In the booklet’s brand–company table, which company is associated with Picnic?",
+      "f7233af6d12b"
+    ],
+    [
+      25,
+      "In the booklet’s brand–company table, which company is associated with Binaca?",
+      "3c0fdef22582"
+    ],
+    [
+      25,
+      "In the booklet’s brand–company table, which company is associated with Real?",
+      "3c0fdef22582"
+    ],
+    [
+      25,
+      "In the booklet’s brand–company table, which company is associated with Chawyanprash?",
+      "3c0fdef22582"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Annapurna Atta?",
+      "052df09ce196"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Elizabeth Arden?",
+      "346ebadedc42"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Kissan Annapurna?",
+      "346ebadedc42"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Ayush?",
+      "346ebadedc42"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Clinic Plus?",
+      "346ebadedc42"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Pepsodent?",
+      "346ebadedc42"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Fair & Lovely?",
+      "346ebadedc42"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Aashirvaad?",
+      "0865b0c9ca06"
+    ],
+    [
+      26,
+      "In the booklet’s brand–company table, which company is associated with Classmate?",
+      "0865b0c9ca06"
+    ],
+    [
+      27,
+      "In the booklet’s brand–company table, which company is associated with Santoor?",
+      "cfd9891ebfa4"
+    ],
+    [
+      33,
+      "Which state or region is associated with Nautanki?",
+      "836840cf657c"
+    ],
+    [
+      33,
+      "Which state or region is associated with Karan?",
+      "836840cf657c"
+    ],
+    [
+      33,
+      "Which state or region is associated with Raslila?",
+      "7f96c0d46d85"
+    ],
+    [
+      33,
+      "Which state or region is associated with Khayal?",
+      "287212bb4279"
+    ],
+    [
+      33,
+      "Which state or region is associated with Rauf?",
+      "cc0e1225dd3c"
+    ],
+    [
+      33,
+      "Which state or region is associated with Kumaon?",
+      "836840cf657c"
+    ],
+    [
+      33,
+      "Which state or region is associated with Lai Haroba?",
+      "cd3ac19aa10d"
+    ],
+    [
+      33,
+      "Which state or region is associated with Lavani?",
+      "8240269ae8fb"
+    ],
+    [
+      33,
+      "Which state or region is associated with Theyyam?",
+      "4f88316a40ed"
+    ],
+    [
+      33,
+      "Which state or region is associated with Lezim?",
+      "8240269ae8fb"
+    ],
+    [
+      33,
+      "Which state or region is associated with Tippani?",
+      "7f96c0d46d85"
+    ],
+    [
+      33,
+      "Which state or region is associated with Lota?",
+      "591087915614"
+    ],
+    [
+      33,
+      "Which state or region is associated with Maach?",
+      "591087915614"
+    ],
+    [
+      34,
+      "Where is Harley Street located?",
+      "b6fa0bdfa90e"
+    ],
+    [
+      35,
+      "Where is Chilka Lake located?",
+      "1fd4832e7cea"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Budapest?",
+      "67b2cab6042e"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Vienna?",
+      "67b2cab6042e"
+    ],
+    [
+      35,
+      "Where is Nagin Lake located?",
+      "99a76e612e19"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Delhi?",
+      "510e7d1e1acb"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Haridwar?",
+      "d1dfbff6e360"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Kanpur?",
+      "d1dfbff6e360"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Patna?",
+      "d1dfbff6e360"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Varanasi?",
+      "d1dfbff6e360"
+    ],
+    [
+      35,
+      "Which river is associated with the city of Amaravati?",
+      "3dbf588a991a"
+    ],
+    [
+      36,
+      "What is the capital of Afghanistan?",
+      "026ae9019638"
+    ],
+    [
+      36,
+      "What is the capital of Australia?",
+      "0cf5ecb5a512"
+    ],
+    [
+      36,
+      "What is the capital of Bangladesh?",
+      "163eafe8e68f"
+    ],
+    [
+      36,
+      "What is the capital of Brazil?",
+      "1969b25470bd"
+    ],
+    [
+      36,
+      "What is the capital of Cambodia?",
+      "a67d84ba3435"
+    ],
+    [
+      36,
+      "What is the capital of Canada?",
+      "5c300b3e2374"
+    ],
+    [
+      36,
+      "What is the capital of China?",
+      "a9700615a524"
+    ],
+    [
+      36,
+      "What is the capital of Denmark?",
+      "686be35d148c"
+    ],
+    [
+      36,
+      "What is the capital of Egypt?",
+      "ae410bb00e8d"
+    ],
+    [
+      36,
+      "What is the capital of France?",
+      "c6a211b43148"
+    ],
+    [
+      36,
+      "What is the capital of Germany?",
+      "f880967660f1"
+    ],
+    [
+      36,
+      "What is the capital of Greece?",
+      "df33a4b9433a"
+    ],
+    [
+      36,
+      "What is the capital of India?",
+      "2952c19396a1"
+    ],
+    [
+      36,
+      "What is the capital of Italy?",
+      "4a3fca99f2f0"
+    ],
+    [
+      36,
+      "What is the capital of Japan?",
+      "b79fb0486d83"
+    ],
+    [
+      36,
+      "What is the capital of Jordan?",
+      "7371efd77257"
+    ],
+    [
+      36,
+      "What is the capital of Kenya?",
+      "10575276a4fc"
+    ],
+    [
+      36,
+      "What is the capital of Kyrgyzstan?",
+      "7eff2380a14f"
+    ],
+    [
+      37,
+      "What is the capital of Lebanon?",
+      "c04259cb50d1"
+    ],
+    [
+      37,
+      "What is the capital of Libya?",
+      "8598c858b6da"
+    ],
+    [
+      37,
+      "What is the capital of Malaysia?",
+      "d46e08470263"
+    ],
+    [
+      37,
+      "What is the capital of Maldives?",
+      "292e1c228627"
+    ],
+    [
+      37,
+      "What is the capital of Mexico?",
+      "607843c2b1c8"
+    ],
+    [
+      37,
+      "What is the capital of Mongolia?",
+      "728f97134f2b"
+    ],
+    [
+      37,
+      "What is the capital of Nepal?",
+      "022b61aa0993"
+    ],
+    [
+      37,
+      "What is the capital of Netherlands?",
+      "4918dd0563af"
+    ],
+    [
+      37,
+      "What is the capital of New Zealand?",
+      "dc26559abbf6"
+    ],
+    [
+      37,
+      "What is the capital of Nigeria?",
+      "feabc77ccba2"
+    ],
+    [
+      37,
+      "What is the capital of Pakistan?",
+      "41e40aec0801"
+    ],
+    [
+      37,
+      "What is the capital of Papua New Guinea?",
+      "509ce58e69e2"
+    ],
+    [
+      37,
+      "What is the capital of Philippines?",
+      "3568083d89d2"
+    ],
+    [
+      37,
+      "What is the capital of Portugal?",
+      "aa1d246bd209"
+    ],
+    [
+      37,
+      "What is the capital of Russia?",
+      "edf193559e68"
+    ],
+    [
+      37,
+      "What is the capital of Saudi Arabia?",
+      "032b43f603be"
+    ],
+    [
+      37,
+      "What is the capital of Singapore?",
+      "a0d7a31b1ca8"
+    ],
+    [
+      37,
+      "What is the capital of South Sudan?",
+      "2c34515b6cef"
+    ],
+    [
+      37,
+      "What is the capital of Spain?",
+      "a2e17bb97bdd"
+    ],
+    [
+      37,
+      "What is the capital of Taiwan?",
+      "39857fcac300"
+    ],
+    [
+      37,
+      "What is the capital of Tajikistan?",
+      "3197a578af3d"
+    ],
+    [
+      37,
+      "What is the capital of Thailand?",
+      "a84dea5f3f9d"
+    ],
+    [
+      37,
+      "What is the capital of Tunisia?",
+      "2bb2ea000176"
+    ],
+    [
+      37,
+      "What is the capital of Turkey?",
+      "b5ee8645b4fc"
+    ],
+    [
+      37,
+      "What is the capital of Turkmenistan?",
+      "0af3c8e3952f"
+    ],
+    [
+      37,
+      "What is the capital of United Kingdom?",
+      "dcbe1efbc280"
+    ],
+    [
+      37,
+      "What is the capital of Uzbekistan?",
+      "911256801e80"
+    ],
+    [
+      37,
+      "What is the capital of Vietnam?",
+      "29cec658cb9a"
+    ],
+    [
+      37,
+      "What currency is used in Australia?",
+      "6f10563b196f"
+    ],
+    [
+      37,
+      "What currency is used in Bangladesh?",
+      "7491af2a0906"
+    ],
+    [
+      37,
+      "What currency is used in Bhutan?",
+      "33f98991fc90"
+    ],
+    [
+      37,
+      "What currency is used in Canada?",
+      "d912dc5a3f00"
+    ],
+    [
+      37,
+      "What currency is used in Taiwan?",
+      "8de55eca594a"
+    ],
+    [
+      37,
+      "What currency is used in Egypt?",
+      "b62b443cd690"
+    ],
+    [
+      37,
+      "What currency is used in Malaysia?",
+      "13f620010ed2"
+    ],
+    [
+      37,
+      "What currency is used in Maldives?",
+      "5dc7047d0d75"
+    ],
+    [
+      37,
+      "What currency is used in Nepal?",
+      "2e19d28e8a12"
+    ],
+    [
+      38,
+      "What currency is used in New Zealand?",
+      "0e75dedf558c"
+    ],
+    [
+      38,
+      "What currency is used in France?",
+      "5e2a3c0927d6"
+    ],
+    [
+      38,
+      "What currency is used in Pakistan?",
+      "dbda178c7074"
+    ],
+    [
+      38,
+      "What currency is used in Russia?",
+      "2b4ddde6be9f"
+    ],
+    [
+      38,
+      "What currency is used in Singapore?",
+      "2ae3d748f63a"
+    ],
+    [
+      38,
+      "What currency is used in Ireland?",
+      "f53e358c25bd"
+    ],
+    [
+      38,
+      "What currency is used in South Africa?",
+      "6a0d76a4bd97"
+    ],
+    [
+      38,
+      "What currency is used in Israel?",
+      "d70f775e0017"
+    ],
+    [
+      38,
+      "What currency is used in Italy?",
+      "70d4ca306233"
+    ],
+    [
+      38,
+      "What currency is used in Japan?",
+      "fc144ace9543"
+    ],
+    [
+      38,
+      "What currency is used in Thailand?",
+      "97afb8148519"
+    ],
+    [
+      38,
+      "What currency is used in Myanmar?",
+      "7238a59cb999"
+    ],
+    [
+      38,
+      "What is the legislature of Australia called?",
+      "8987d8413de6"
+    ],
+    [
+      38,
+      "What is the legislature of Denmark called?",
+      "b00450ab00ad"
+    ],
+    [
+      38,
+      "What is the legislature of France called?",
+      "7ec3bf691236"
+    ],
+    [
+      38,
+      "What is the legislature of Hungary called?",
+      "7ec3bf691236"
+    ],
+    [
+      38,
+      "What is the legislature of Japan called?",
+      "05543489c794"
+    ],
+    [
+      38,
+      "What is the legislature of Maldives called?",
+      "02440250de6e"
+    ],
+    [
+      38,
+      "What is the legislature of Norway called?",
+      "e0157efd7629"
+    ],
+    [
+      38,
+      "What is the legislature of Spain called?",
+      "963565118cc0"
+    ],
+    [
+      38,
+      "What is the legislature of Switzerland called?",
+      "e889535e7ff9"
+    ],
+    [
+      38,
+      "What is the legislature of U.S.A called?",
+      "b036ee8e66c8"
+    ],
+    [
+      43,
+      "Who wrote “India The Life of Indira Nehru Gandhi”?",
+      "4cd2a393bbbf"
+    ],
+    [
+      44,
+      "Who wrote “The Merchant of Venice”?",
+      "cd40650d0915"
+    ],
+    [
+      45,
+      "Who wrote “The Wealth of Nations”?",
+      "49dbe82976e0"
+    ],
+    [
+      45,
+      "Who wrote “Wings of Fire”?",
+      "5469b25aee94"
+    ],
+    [
+      45,
+      "On which date is Army Day observed?",
+      "35ce1467330c"
+    ],
+    [
+      45,
+      "On which date is World Cancer Day observed?",
+      "3abdf57dce78"
+    ],
+    [
+      45,
+      "On which date is World Radio Day observed?",
+      "53a9caef3459"
+    ],
+    [
+      45,
+      "On which date is International Mother Language Day observed?",
+      "9b2293dc5d41"
+    ],
+    [
+      45,
+      "On which date is National Science Day observed?",
+      "d18ab80a2ca7"
+    ],
+    [
+      46,
+      "On which date is World Wildlife Day observed?",
+      "cdc638f97181"
+    ],
+    [
+      46,
+      "On which date is International Women’s Day observed?",
+      "8e52c6a3a35c"
+    ],
+    [
+      46,
+      "On which date is World Consumer Rights Day observed?",
+      "a7c6ae1a09d7"
+    ],
+    [
+      46,
+      "On which date is International Day of Happiness observed?",
+      "2373ba6f052f"
+    ],
+    [
+      46,
+      "On which date is World Water Day observed?",
+      "1b6ee4f06bf0"
+    ],
+    [
+      46,
+      "On which date is World Meteorological Day observed?",
+      "36025d74202b"
+    ],
+    [
+      46,
+      "On which date is World Autism Awareness Day observed?",
+      "8bc608406614"
+    ],
+    [
+      46,
+      "On which date is National Maritime Day observed?",
+      "fb6e8371aa80"
+    ],
+    [
+      46,
+      "On which date is World Health Day observed?",
+      "427f12bc09e4"
+    ],
+    [
+      46,
+      "On which date is World Heritage Day observed?",
+      "458319c22fcc"
+    ],
+    [
+      46,
+      "On which date is World Intellectual Property Day observed?",
+      "61102cfe6a79"
+    ],
+    [
+      46,
+      "On which date is International Labour Day observed?",
+      "02f5c77a2134"
+    ],
+    [
+      46,
+      "On which date is World Press Freedom Day observed?",
+      "50655a89646d"
+    ],
+    [
+      46,
+      "On which date is National Technology Day observed?",
+      "89818e7f032e"
+    ],
+    [
+      46,
+      "On which date is Anti Terrorism Day observed?",
+      "5150e50a8441"
+    ],
+    [
+      46,
+      "On which date is International Day of UN Peacekeepers observed?",
+      "d31ab3bc9bd7"
+    ],
+    [
+      46,
+      "On which date is World Environment Day observed?",
+      "5dd6666354bc"
+    ],
+    [
+      46,
+      "On which date is World Oceans Day observed?",
+      "5e222eb674a3"
+    ],
+    [
+      46,
+      "On which date is World Day Against Child Labour observed?",
+      "b613a617adaa"
+    ],
+    [
+      46,
+      "On which date is World Day to Combat Desertification observed?",
+      "d527c688ad2b"
+    ],
+    [
+      46,
+      "On which date is World Refugee Day observed?",
+      "6a4f604f6c22"
+    ],
+    [
+      46,
+      "On which date is International Day of the World's Indigenous Peoples observed?",
+      "7e1c1ef74c77"
+    ],
+    [
+      46,
+      "On which date is International Youth Day observed?",
+      "1b84c273e63f"
+    ],
+    [
+      46,
+      "On which date is World Humanitarian Day observed?",
+      "6e1f4fbe18bf"
+    ],
+    [
+      46,
+      "On which date is National Sports Day observed?",
+      "90ac31002f3f"
+    ],
+    [
+      46,
+      "On which date is International Literacy Day observed?",
+      "8c819cc321ce"
+    ],
+    [
+      47,
+      "On which date is International Day of Democracy observed?",
+      "e0e832ba67c8"
+    ],
+    [
+      47,
+      "On which date is World Ozone Day observed?",
+      "465f9aa4b2b3"
+    ],
+    [
+      47,
+      "On which date is International Day of Peace observed?",
+      "ff0c966f0c40"
+    ],
+    [
+      47,
+      "On which date is World Tourism Day observed?",
+      "df0b025cc21d"
+    ],
+    [
+      47,
+      "On which date is International Day of Non-Violence observed?",
+      "639ce4121e7f"
+    ],
+    [
+      47,
+      "On which date is International Day of Rural Women observed?",
+      "3fe8ce1e69f4"
+    ],
+    [
+      47,
+      "On which date is World Food Day observed?",
+      "e9a44f82ac27"
+    ],
+    [
+      47,
+      "On which date is National Cancer Awareness Day observed?",
+      "e2dc992ac100"
+    ],
+    [
+      47,
+      "On which date is International Day of Persons with Disabilities observed?",
+      "0efbfadab4f9"
+    ],
+    [
+      47,
+      "On which date is World Soil Day observed?",
+      "083b8e7c790b"
+    ],
+    [
+      47,
+      "On which date is Human Rights Day observed?",
+      "a936f0f5e5ec"
+    ],
+    [
+      47,
+      "On which date is National Energy Conservation Day observed?",
+      "31847e24dd33"
+    ],
+    [
+      47,
+      "On which date is International Migrants Day observed?",
+      "69a9148b7a22"
+    ],
+    [
+      47,
+      "Where is the headquarters of Asian Development Bank (ADB)?",
+      "683180b0e51a"
+    ],
+    [
+      51,
+      "In which year was Morarji Desai awarded the Bharat Ratna?",
+      "2268e8da31f8"
+    ],
+    [
+      51,
+      "In which year was Satyajit Ray awarded the Bharat Ratna?",
+      "e91f2523bfc7"
+    ],
+    [
+      51,
+      "In which year was C. Subramaniam awarded the Bharat Ratna?",
+      "af049d1b07fd"
+    ],
+    [
+      51,
+      "In which year was P. D. Tandon awarded the Bharat Ratna?",
+      "215eca80448d"
+    ],
+    [
+      51,
+      "In which year was P. V. Kane awarded the Bharat Ratna?",
+      "5ed22d3f48f1"
+    ]
+  ],
+  "skip_log": [
+    [
+      1,
+      "Who discovered Pluto in 1930?",
+      "insufficient distinct distractors"
+    ],
+    [
+      1,
+      "Who discovered Uranus in 1781?",
+      "insufficient distinct distractors"
+    ],
+    [
+      4,
+      "What is the largest country in the world by area?",
+      "insufficient distinct distractors"
+    ],
+    [
+      4,
+      "What is the smallest sovereign country by area?",
+      "insufficient distinct distractors"
+    ],
+    [
+      7,
+      "Who composed Jana Gana Mana?",
+      "insufficient distinct distractors"
+    ],
+    [
+      7,
+      "Who wrote Vande Mataram?",
+      "insufficient distinct distractors"
+    ],
+    [
+      35,
+      "Where is Khajuraho Temples located?",
+      "answer disclosed in stem"
+    ],
+    [
+      35,
+      "Where is Mumbai Malabar Hill located?",
+      "answer disclosed in stem"
+    ],
+    [
+      35,
+      "Where is Sanchi Stupa located?",
+      "answer disclosed in stem"
+    ],
+    [
+      42,
+      "Who wrote “Lee Iacocca”?",
+      "answer disclosed in stem"
+    ]
+  ],
+  "additional_curated_questions": 72,
+  "quality_review_removed": 95,
+  "quality_review_log": [
+    [
+      "p. 40",
+      "Who wrote “Confessions”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 40",
+      "Who wrote “Don Juan”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 41",
+      "Who wrote “First Circle”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 42",
+      "Who wrote “Invisible Man”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 42",
+      "Who wrote “Mahatma Gandhi”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 42",
+      "Who wrote “My India”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 43",
+      "Who wrote “Plain Speaking”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 43",
+      "Who wrote “Principia Mathematica”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 44",
+      "Who wrote “The Fury”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 44",
+      "Who wrote “The Lost World”?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 25",
+      "Who is historically associated with founding DLF?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Suraksha?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Healthy World?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Excalibur?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with TouchTel?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Milkman?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Nature Fresh Atta?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Coca-Cola?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Nyle?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Icycool?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Onjus?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 25",
+      "In the booklet’s brand–company table, which company is associated with Traveller?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Godrej Shakti?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Amul?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Arun Ice-cream?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Complan?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Henko?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Achiever?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Dream Neo?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Scullers?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Sundrop Oil?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Kitchens of India?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Nivea?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Ultima?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Challenger?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Dockers?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Louis Philips?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with National?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Corona?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Dhara?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Swift?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Monte Carlo?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Cheeselings?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Nutyumz?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Kashish?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Knock Out?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 26",
+      "In the booklet’s brand–company table, which company is associated with Samrat?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 27",
+      "In the booklet’s brand–company table, which company is associated with b-drive?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 27",
+      "In the booklet’s brand–company table, which company is associated with Guess?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 27",
+      "In the booklet’s brand–company table, which company is associated with Synchrony?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 27",
+      "In the booklet’s brand–company table, which company is associated with Kiwi Shoe Polish?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 27",
+      "In the booklet’s brand–company table, which company is associated with Wipro Vanaspati?",
+      "mutable or unclear historical brand association"
+    ],
+    [
+      "p. 34",
+      "Where is Broadway located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 34",
+      "Where is Brown House located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 34",
+      "Where is Oval located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 34",
+      "Where is Potah located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 34",
+      "Where is Pyramids located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 34",
+      "Where is Shaw-Dragon-Pagoda located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 34",
+      "Where is Vatican located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 35",
+      "Where is Bhakra Nangal Dam located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 35",
+      "Where is Jantar Mantar located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 35",
+      "Which river is associated with the city of Yangon?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 35",
+      "Where is Lingaraj Temple located?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 35",
+      "Which river is associated with the city of Badrinath?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 36",
+      "What is the capital of Kosovo?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 37",
+      "What is the capital of Federated States of?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 37",
+      "What is the capital of the Grenadines?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 37",
+      "What is the capital of Principe?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 37",
+      "What is the capital of Syria?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 45",
+      "On which date is Pravasi Bharatiya Divas (NRI Day) observed?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 46",
+      "On which date is International Day of Remembrance for the Victims of Slavery and the Transatlantic slave observed?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 46",
+      "On which date is National Water Day observed?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 46",
+      "On which date is Day of the sea fares observed?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 17",
+      "Which field is described as: The branch of medicine dealing with epidemic diseases?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 22",
+      "Which sport is associated with steeplechase?",
+      "ambiguous, outdated or unreliable source entry"
+    ],
+    [
+      "p. 45",
+      "On which date is National Youth Day (Birth Day of Swami Vivekananda) observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 45",
+      "On which date is National Voters Day observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 45",
+      "On which date is Republic Day of India observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 45",
+      "On which date is International Day of Commemoration in Memory of the Victims of the Holocaust observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 46",
+      "On which date is International Mother Earth Day observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 46",
+      "On which date is International Day for Biological Diversity observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 46",
+      "On which date is International Day of Yoga observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 46",
+      "On which date is Independence Day (India) observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 46",
+      "On which date is Teachers’ Day (India) observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is International Day of Older Persons observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is World Animal Day observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is International Day of the Girl Child observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is International Day for the Eradication of Poverty observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is United Nations Day observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is International Day for Tolerance observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is Universal Children’s Day observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is International Day for the Elimination of Violence against Women observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is Constitution Day in India observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is World AIDS Day observed?",
+      "alternate name of existing fixed-day question"
+    ],
+    [
+      "p. 47",
+      "On which date is International Anti-Corruption Day observed?",
+      "alternate name of existing fixed-day question"
+    ]
+  ],
+  "validation": "All new items have unique IDs, four normalized-distinct options, valid answer indices, and page/source labels. All 764 original records retained; prior IDs unchanged."
+}

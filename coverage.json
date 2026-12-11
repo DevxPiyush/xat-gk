@@ -1,0 +1,333 @@
+{
+  "sources": [
+    [
+      "xat-2013-question-paper-by-cracku(1).txt",
+      28,
+      30
+    ],
+    [
+      "xat-2016-question-paper-by-cracku (1).txt",
+      23,
+      25
+    ],
+    [
+      "xat-2017-question-paper-by-cracku(1).txt",
+      24,
+      25
+    ],
+    [
+      "xat-2023-question-paper-by-cracku(1).txt",
+      22,
+      25
+    ],
+    [
+      "xat-2025-question-paper-by-cracku.txt",
+      17,
+      20
+    ],
+    [
+      "gk.txt",
+      17,
+      20
+    ],
+    [
+      "xat-gk-questions-with-answers-029263ab66a4f.txt",
+      76,
+      76
+    ],
+    [
+      "xat-2027-gk-practice-questions.txt",
+      25,
+      25
+    ],
+    [
+      "XAT Webinar Session.txt",
+      70,
+      70
+    ],
+    [
+      "Static-GK-August-2021.pdf",
+      511,
+      "selected text-table rows"
+    ],
+    [
+      "2002 webinar topics",
+      12,
+      "selected unkeyed prompts converted to MCQs"
+    ]
+  ],
+  "omissions": [
+    [
+      "XAT 2013",
+      98,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2013",
+      96,
+      "Question/options not reliably parsed"
+    ],
+    [
+      "XAT 2016",
+      91,
+      "Question/options not reliably parsed"
+    ],
+    [
+      "XAT 2016",
+      86,
+      "Question/options not reliably parsed"
+    ],
+    [
+      "XAT 2017",
+      85,
+      "Question/options not reliably parsed"
+    ],
+    [
+      "XAT 2023",
+      83,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2023",
+      89,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2023",
+      94,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2025",
+      77,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2025",
+      83,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2025",
+      93,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2026",
+      1,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2026",
+      14,
+      "Matching/image context not safely recoverable"
+    ],
+    [
+      "XAT 2026",
+      17,
+      "Question/options not reliably parsed"
+    ],
+    [
+      "Static GK August 2021",
+      "p64",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p64",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p65",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p65",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p90",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p26",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p26",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p27",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p27",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p27",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p28",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p69",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p69",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p70",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p70",
+      "Incomplete table row or distractor"
+    ],
+    [
+      "Static GK August 2021",
+      "p70",
+      "Incomplete table row or distractor"
+    ]
+  ],
+  "duplicates": 36,
+  "total": 764,
+  "excluded": [
+    "2014, 2015, 2018: Quant-only papers; no GK section",
+    "2016 duplicate PDF: identical SHA-256; processed once",
+    "Static notes: image-only military exercise pages 92–101, and ambiguous or incomplete table rows not imported",
+    "2002 webinar: unkeyed or incomplete prompts not suitable for reliable MCQ conversion omitted"
+  ],
+  "counts_by_kind": {
+    "PYQ": 130,
+    "Practice": 169,
+    "Generated": 465
+  },
+  "domains": [
+    {
+      "name": "Arts & Culture",
+      "slug": "arts-culture",
+      "count": 24
+    },
+    {
+      "name": "Business",
+      "slug": "business",
+      "count": 20
+    },
+    {
+      "name": "Finance",
+      "slug": "finance",
+      "count": 110
+    },
+    {
+      "name": "Geography",
+      "slug": "geography",
+      "count": 165
+    },
+    {
+      "name": "History",
+      "slug": "history",
+      "count": 5
+    },
+    {
+      "name": "Important days",
+      "slug": "important-days",
+      "count": 128
+    },
+    {
+      "name": "Miscellaneous",
+      "slug": "miscellaneous",
+      "count": 108
+    },
+    {
+      "name": "Polity",
+      "slug": "polity",
+      "count": 34
+    },
+    {
+      "name": "Science & Tech",
+      "slug": "science-tech",
+      "count": 106
+    },
+    {
+      "name": "Sports",
+      "slug": "sports",
+      "count": 12
+    },
+    {
+      "name": "World Affairs",
+      "slug": "world-affairs",
+      "count": 52
+    }
+  ],
+  "static_expansion": {
+    "source": "SM1002211_Chapters.pdf",
+    "new_questions": 1357,
+    "total_questions": 2121,
+    "report": "static-expansion-report.json",
+    "scope": "Static facts only; existing questions retained"
+  }
+}

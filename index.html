@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#153522">
+    <title>GKVERSE / Prehistoric Expedition</title>
+    <link rel="stylesheet" href="style.css?v=field-expedition-14">
+</head>
+
+<body>
+    <div id="boot" role="status" aria-label="Loading GKVERSE">
+        <div class="boot-title" aria-hidden="true"><span>G</span><span>K</span><span>V</span><span>E</span><span>R</span><span>S</span><span>E</span></div>
+        <div class="boot-progress">
+            <span id="loader-percent" class="loader-percent">00%</span>
+            <span class="boot-progress-line" aria-hidden="true"><i></i></span>
+        </div>
+    </div>
+    <header class="site-nav"><a class="brand" href="#home">✳ GK<span>VERSE</span><small> PREHISTORIC FIELD GUIDE</small></a>
+        <nav aria-label="Main navigation"><a href="#domains">Habitats</a><a href="#operations">Challenges</a><a href="#progress">Field log</a>
+        </nav>
+        <div class="header-right"><div class="xp">✦ <span id="xp">0</span> XP</div></div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <img class="hero-forest" src="assets/forest-canopy.svg" alt="" aria-hidden="true">
+            <div class="hero-copy">
+                <div class="eyebrow"><span class="live"></span> XAT GENERAL KNOWLEDGE / FIELD GUIDE 027</div>
+                <h1 class="hero-title"><a class="hero-word word-one" href="#domains">KNOWLEDGE</a><a
+                        class="hero-word word-two" href="#domains">GOES WILD.</a></h1>
+                <p>A prehistoric field guide for curious minds. Pick a subject, explore its questions and
+                    build your field log.</p>
+                <a class="primary" href="#domains">Explore all topics <span>↓</span></a>
+                <div class="hero-meta"><span id="question-count">LOADING FIELD NOTES</span><span> / </span><span>11
+                        KNOWLEDGE HABITATS</span></div>
+            </div>
+        </section>
+        <section class="section" id="domains">
+            <div class="section-head">
+                <div>
+                    <div class="eyebrow">01 / FIELD HABITATS</div>
+                    <h2>Choose your <em>habitat.</em></h2>
+                </div>
+                <p>One subject at a time. Scroll through the knowledge habitats, then open a quick trail or the full question bank.</p>
+            </div>
+            <div class="domain-grid" id="domain-grid"></div>
+        </section>
+        <section class="section" id="operations">
+            <div class="section-head">
+                <div>
+                    <div class="eyebrow">02 / EXPEDITION CHALLENGES</div>
+                    <h2>Test your <em>instincts.</em></h2>
+                </div>
+                <p>Race the clock, revisit the archive, or search the whole field guide.</p>
+            </div>
+            <div class="op-grid"><button class="op" id="exam"><small>01 / TIMED SIMULATION</small>
+                    <h3>Exam flight</h3>
+                    <p>20 mixed questions · 10 minutes · answers at landing.</p><b>Begin simulation ↗</b>
+                </button><button class="op" id="pyq"><small>02 / ARCHIVE</small>
+                    <h3>Previous year papers</h3>
+                    <p>Choose a year and practice extracted GK questions.</p><b>Open archive ↗</b>
+                </button><button class="op" id="retry"><small>03 / REINFORCEMENT</small>
+                    <h3>Recovery mission</h3>
+                    <p>Revisit questions you previously missed.</p><b>Review mistakes ↗</b>
+                </button><button class="op" id="library"><small>04 / INTELLIGENCE</small>
+                    <h3>Answer library</h3>
+                    <p>Search all questions, answers and source labels.</p><b>Open library ↗</b>
+                </button></div>
+        </section>
+        <section class="section journey" id="progress">
+            <div class="eyebrow">03 / FIELD LOG</div>
+            <h2>Track your <em>expedition.</em></h2>
+            <div class="stats" id="stats"></div>
+            <div class="mastery" id="mastery"></div>
+            <p id="rank" class="rank"></p>
+        </section>
+    </main>
+    <footer><span>✳ GKVERSE / PREHISTORIC STUDY EXPEDITION</span><a href="coverage.json" target="_blank">Source coverage &
+            limitations ↗</a><span>Historical answers reflect source dates.</span></footer>
+    <dialog id="quiz">
+        <div id="quiz-content"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="app.js?v=field-expedition-9"></script>
+</body>
+
+</html>
